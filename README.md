@@ -6,13 +6,9 @@
 ### Задача 1
   
    
-![alt text](https://github.com/SLzDevOps/netology-kubernetes-9/blob/main/screenshots/Screenshot_1026.png).
-![alt text](https://github.com/SLzDevOps/netology-kubernetes-9/blob/main/screenshots/Screenshot_1027.png).
-      
-    
-### Задача 2
+![alt text](https://github.com/SLzDevOps/netology-kubernetes-10/blob/main/screenshots/Screenshot_1034.png).
+![alt text](https://github.com/SLzDevOps/netology-kubernetes-10/blob/main/screenshots/Screenshot_1035.png).
+![alt text](https://github.com/SLzDevOps/netology-kubernetes-10/blob/main/screenshots/Screenshot_1036.png).
+![alt text](https://github.com/SLzDevOps/netology-kubernetes-10/blob/main/screenshots/Screenshot_1037.png).
 
-    
-![alt text](https://github.com/SLzDevOps/netology-kubernetes-9/blob/main/screenshots/Screenshot_1029.png).
-![alt text](https://github.com/SLzDevOps/netology-kubernetes-9/blob/main/screenshots/Screenshot_1030.png).
-![alt text](https://github.com/SLzDevOps/netology-kubernetes-9/blob/main/screenshots/Screenshot_1032.png).
+
