@@ -1,1 +1,18 @@
-# netology-kubernetes-10
+# Домашнее задание "Как работает сеть в K8s" - `Фомичев Анатолий`
+
+## Ссылка на Д3 - https://github.com/netology-code/kuber-homeworks/blob/main/3.3/3.3.md
+
+  
+### Задача 1
+  
+   
+![alt text](https://github.com/SLzDevOps/netology-kubernetes-9/blob/main/screenshots/Screenshot_1026.png).
+![alt text](https://github.com/SLzDevOps/netology-kubernetes-9/blob/main/screenshots/Screenshot_1027.png).
+      
+    
+### Задача 2
+
+    
+![alt text](https://github.com/SLzDevOps/netology-kubernetes-9/blob/main/screenshots/Screenshot_1029.png).
+![alt text](https://github.com/SLzDevOps/netology-kubernetes-9/blob/main/screenshots/Screenshot_1030.png).
+![alt text](https://github.com/SLzDevOps/netology-kubernetes-9/blob/main/screenshots/Screenshot_1032.png).
